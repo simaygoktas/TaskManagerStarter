@@ -43,7 +43,7 @@ class TaskViewModel : ViewModel() {
     /**
      * Q3 – Update a task's completion status through the repository.
      */
-    fun updateTaskCompletion(taskId: Int, isCompleted: Boolean) {
+    suspend fun updateTaskCompletion(taskId: Int, isCompleted: Boolean) {
         // TODO Q3-4: Launch a coroutine in viewModelScope.
         // Call repository.updateTaskCompletion(taskId, isCompleted).
         repository.updateTaskCompletion(TaskId, isCompleted)
