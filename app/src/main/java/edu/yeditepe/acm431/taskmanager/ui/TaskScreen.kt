@@ -97,10 +97,13 @@ fun TaskScreenContent(
             when {
                 uiState.isLoading -> {
                     // TODO Q5-1: Display a CircularProgressIndicator.
+                     CircularProgressIndicator()
                 }
 
                 uiState.tasks.isEmpty() -> {
                     // TODO Q5-2: Display a helpful message that there are no tasks.
+                    return "Don't lose hopes!"
+
                 }
 
                 else -> {
